@@ -29,7 +29,7 @@ def top_k_merchants(payments, k):
     for p in payments:
         hash_map[p] = hash_map.get(p, 0) + 1
 
-    sorted_merchants = sorted(hash_map.keys(), key=lambda m: (-hash_map[m], m))
+    sorted_merchants = sorted(hash_map.keys(), key=lambda m: (hash_map[m], m))
     return sorted_merchants[:k]
 
 
